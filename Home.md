@@ -25,5 +25,5 @@ This project is forked from [reusu/FFXIVChnTextPatch](https://github.com/reusu/F
 
 [The notes of compile process can be found here.](https://hackmd.io/@GpointChen/SJi_gv-ad) (written in zh-TW)
 
-A note to compile in MacOS can be found in `docs` directory.
+The notes to compile in MacOS or SteamOS can be found in `docs` directory.
 
