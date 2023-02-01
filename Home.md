@@ -3,7 +3,7 @@ Welcome to the FFXIVChnTextPatch-GP wiki!
 ## FFXIV Translation Patch Tool (English Description)
 This tool is used to translate the in-game text and patch the Chinese font files.
 
-It is available to translate via the CSV files that are generated based on a modified version of SaintCoinach. You can also replace the in-game text with anything you want by editing the CSV files.
+It is available to translate via the CSV files that are generated based on [a modified version of SaintCoinach](https://github.com/GpointChen/SaintCoinach/tree/hexcode). You can also replace the in-game text with anything you want by editing the CSV files.
 
 We only provide the CSV files for the translation, not the files from the CN servers.
 
